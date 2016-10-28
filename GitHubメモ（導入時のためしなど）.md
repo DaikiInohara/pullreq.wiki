@@ -43,7 +43,7 @@ git pull origin master
 ■リポジトリの共同編集者を招待する方法
 http://8note.phpapps.jp/github-リポジトリの共同編集者を招待する方法/
 
-■リポジトリの共同編集者を招待する方法－実際に試した内容
+### ■リポジトリの共同編集者を招待する方法－実際に試した内容
 1. githubのページのリポジトリで、右上の「＋」から New Collaborator を選択。
 2. Search by username, full name or email addressのところのテキストボックスに、招待したい人のユーザー名を入れる。
 3. 「Add collaborator」を押す。
