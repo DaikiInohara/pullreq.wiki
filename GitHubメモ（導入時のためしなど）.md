@@ -13,7 +13,7 @@ http://blog.qnyp.com/2013/05/28/pull-request-for-github-beginners/
 #### ■GitHubDesktopのダウンロード
 https://desktop.github.com/
 
-■GitHub Desktopの使い方
+#### ■GitHub Desktopの使い方
 http://qiita.com/yukiyan/items/2ea3dc5813fdba5d9cd2
 
 #### ■クローン作成その１
